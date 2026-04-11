@@ -56,7 +56,7 @@ export default function AIAssistantPage() {
 
               <a
 
-                href="http://localhost:8501"
+                href="https://quality-assistant.onrender.com/"
 
                 target="_blank"
 
