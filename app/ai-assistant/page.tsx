@@ -56,7 +56,7 @@ export default function AIAssistantPage() {
 
               <a
 
-                href="https://quality-assistant.onrender.com/"
+                href="https://quality-assistant.streamlit.app/"
 
                 target="_blank"
 
